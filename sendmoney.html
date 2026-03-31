@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Envío de Dinero</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+    <style>
+    body{     
+            background-color:lightblue;
+            margin: 40px;
+            padding: 10px;
+        }
+        .container {
+            margin: auto;
+            padding: 30px;
+            border-radius: 15px;
+            max-width: 450px;
+        }
+    </style>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+     <div class="container bg-light">
+        <!--Inicio-->
+        <h2>Enviar Dinero</h2>
+        <div class="form-group">
+            <label for="ContactoBuscar">Buscar en tus contactos:</label>
+            <input type="text" class="form-control" id="ContactoBuscar" placeholder="Busqueda">
+        </div>
+        <br>
+        <!--Boton Nuevo Contacto-->
+        <button type="submit" class="btn btn-primary btn-lg" onclick="NuevoContactoAbrir()">Agregar Nuevo Contacto</button>
+        <br>
+        <br>
+        <h3>Contactos</h3>
+        <!--Comienzo lista-->
+        <table>
+        <ul id="ContactoLista" class="list-group">
+            <li class="list-group-item">
+                <div class="ContactoInfo" id="ContactoTransferir">  <!--ocupación span para separar clases en la información, tambien ocupé negrita-->
+                    <span class="ContactoNombre fw-bold">Natanael Pérez</span>   
+                    <span class="ContactoNumCuenta">00-004-1234</span>
+                    <span class="ContactoAlias fw-bold">Nathan</span>
+                    <span class="ContactoBanco">Banco X</span>
+                </div>
+            </li>
+            <li class="list-group-item">
+                <div class="ContactoInfo"> <!--idem linea 41 a 44-->
+                    <span class="ContactoNombre fw-bold">Pedro Pablo</span>   
+                    <span class="ContactoNumCuenta">00-002-5678</span>
+                    <span class="ContactoAlias fw-bold">Pepo</span>
+                    <span class="ContactoBanco">Banco C</span>
+                </div>
+            </li>
+            <br>
+            <button type="submit" class="btn btn-primary btn-lg" onclick="EnviarDinero ()">Enviar Dinero</button>
+        </ul>
+        </table>
+        <br>
+        <a href="menu.html" class="btn btn-secondary btn-lg">Menú Principal</a>
+    </div>
+
+
+</div>
+</body>
+</html>
+
+    <!-- Formulario (emergente) -->
+<div class="modal" id="FormularioEmergente">
+  <div class="modal-dialog">
+    <div class="modal-content p-3">
+
+      <h5>Nuevo Contacto</h5>
+
+      <input id="ContactoNombre" class="form-control mb-2" placeholder="Nombre y apellido">
+      <input id="ContactoNumCuenta" class="form-control mb-2" placeholder="Número de Cuenta">
+      <input id="ContactoAlias" class="form-control mb-2" placeholder="Apodo">
+      <input id="ContactoBanco" class="form-control mb-2" placeholder="Banco">
+
+      <button class="btn btn-primary" onclick="GuardarContacto()">Guardar</button>
+      <button class="btn btn-secondary" onclick="CerrarFormulario()">Cancelar</button>
+
+    </div>
+  </div>
+<script src="variables.js"></script> <!--Documento Javascript-->
